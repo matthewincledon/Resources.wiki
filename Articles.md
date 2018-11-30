@@ -8,3 +8,5 @@ https://guzey.com/
 https://h1bdata.info/index.php?em=&job=Data+Scientist&city=NEW+YORK&year=All+Years
 
 [Wired Climate Change - Nov 2018](https://www.wired.com/story/the-climate-apocalypse-is-now-and-its-happening-to-you/?CNDID=37232134&CNDID=37232134&bxid=MjM5NjgxMTE4NzgzS0&hasha=8ff3963cdc4272953e064188264c9b7e&hashb=807fbbeb3bfdde0536e612d1993058667f1a3321&mbid=nl_112918_daily_list1_p4&utm_brand=wired&utm_mailing=WIRED%20NL%20112918%20(1)&utm_medium=email&utm_source=nl)
+
+[Stock Return Factors](https://en.wikipedia.org/wiki/Fama%E2%80%93French_three-factor_model)
