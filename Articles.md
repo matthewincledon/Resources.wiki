@@ -14,3 +14,5 @@ https://h1bdata.info/index.php?em=&job=Data+Scientist&city=NEW+YORK&year=All+Yea
 [Wired Quantum Computing](https://www.wired.com/story/wired-guide-to-quantum-computing/)
 
 [Accenture Quantum Computing](https://www.accenture.com/us-en/insight-quantum-computing?c=tech_us_technologyinnov_10315072&n=psgs_generic_0718&gclid=Cj0KCQiA6dLgBRDoARIsAJgoM4tuZr0jMX34sQWVG0pht1QikSkyAyQNzBTklsI3ZHZG-9MAqbBqUOgaAshLEALw_wcB)
+
+[50 Best Podcasts 2018](https://www.indiewire.com/gallery/best-podcast-episodes-2018/#!1/best-podcasts-2018/)
