@@ -20,3 +20,5 @@ https://h1bdata.info/index.php?em=&job=Data+Scientist&city=NEW+YORK&year=All+Yea
 [Public Datasets, Beginner Friendly](https://www.kaggle.com/annavictoria/ml-friendly-public-datasets?utm_medium=email&utm_source=intercom&utm_campaign=data+projects+onboarding)
 
 [Freelance Websites](https://www.forbes.com/sites/abdullahimuhammed/2017/06/16/79-websites-to-get-freelance-jobs-fast/#315b2e051688)
+
+[Payments Explanation](https://fin.plaid.com/articles/major-players-in-payment-processing)
