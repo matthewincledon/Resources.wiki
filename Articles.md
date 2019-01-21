@@ -23,4 +23,4 @@ https://h1bdata.info/index.php?em=&job=Data+Scientist&city=NEW+YORK&year=All+Yea
 
 [Payments Explanation](https://fin.plaid.com/articles/major-players-in-payment-processing)
 
-[50 Cities Ranked for Business](The 50 Best Places in America to Start a Business | Inc.com)
+[50 Cities Ranked for Business](https://www.inc.com/surge-cities/best-places-start-business.html)
